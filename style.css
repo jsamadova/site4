@@ -1,0 +1,134 @@
+:root {
+    --mavi: #6bc2f1
+}
+
+header {
+    background: url('img/headerbg.jpg') 58% 50%/cover
+}
+
+footer {
+    background: #072035;
+}
+
+#features1 {
+    background: url('img/features1.jpg') center/cover
+}
+
+#features2 {
+    background: url('img/features2.jpg') center/cover
+}
+
+#features1:hover,
+#features2:hover {
+    opacity: .5;
+}
+
+#features1:hover h4,
+#features2:hover h4 {
+    display: initial !important;
+}
+
+
+.bg-mavi {
+    background-color: var(--mavi)
+}
+
+.bg-boz {
+    background-color: #f1f1f1
+}
+
+.text-mavi {
+    color: var(--mavi)
+}
+
+.vh-50 {
+    height: 50vh
+}
+
+.services-section {
+    padding: 60px 0;
+}
+
+.service-card {
+    padding: 30px 20px;
+    border: 1px solid #e0f7fa;
+}
+
+.service-card i {
+    font-size: 48px;
+    color: #0db8d9;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.service-card h5 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.7;
+}
+
+#gallery img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.testimonial {
+    background: #5bc8f5;
+}
+
+.quote-icon {
+    font-size: 50px;
+    color: white;
+}
+
+.testimonial-text {
+    color: white;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 700px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.active-avatar {
+    width: 65px;
+    height: 65px;
+    opacity: 1;
+    border: 3px solid white;
+}
+
+.arrow {
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background: #0d1b2a;
+    color: #ccc;
+}
+
+footer h5 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
